@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>POGOH</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Leaflet & Chart.js via CDN -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body class="auth-bg">
+  <main class="auth-card">
+    <h1 class="logo">POGOH</h1>
+    <form id="registerForm" class="auth-form card">
+      <label>Username
+        <input id="regUsername" type="text" autocomplete="username" required />
+      </label>
+      <label>Password
+        <input id="regPassword" type="password" autocomplete="new-password" required />
+      </label>
+      <label>Confirm Password
+        <input id="regConfirm" type="password" autocomplete="new-password" required />
+      </label>
+      <button type="submit" class="btn">Create account</button>
+      <p class="muted">Already have an account? <a href="index.html">Login</a>.</p>
+    </form>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
